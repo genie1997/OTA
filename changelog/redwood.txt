@@ -1,0 +1,11 @@
+22-Nov-2026
+- Initial build
+- Android 17, November 2026 security patch
+- Vajra-Neo 2.5 kernel
+- Dolby Atmos
+- Rich haptics
+- Reality Display
+- MIUI Camera 6.4 with Leica
+- High touch polling rate, per-app refresh rate and thermal profiles
+- More Private DNS providers
+- Extra wallpapers
