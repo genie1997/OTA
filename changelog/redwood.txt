@@ -1,3 +1,14 @@
+26-Nov-2026
+- Vajra-Neo 2.6 kernel
+- Control center styles (Nest, Stock, Plume)
+- Control center layout page
+- Battery bar
+- Volume panel on left side and timeout
+- Liquid drop heads-up
+- Custom switch icon
+- Weather app with weather in control center
+- Mobile data tile toggles without dialog
+
 22-Nov-2026
 - Initial build
 - Android 17, November 2026 security patch
