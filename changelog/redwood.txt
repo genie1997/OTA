@@ -1,3 +1,20 @@
+15-Dec-2026
+- Vajra-Neo 2.11 kernel
+- Backported Android security fixes (Sep-Dec 2026)
+- Face unlock
+- Fingerprint swipe gestures
+- Themed icons for all apps
+- In-call vibration options
+- Battery health page and charging optimization
+- Tap to check phone and Flip to Shhh
+- Pixel Clock, Calculator, Wallpaper & style, Weather and Recorder
+- Pixel wallpapers and sounds
+- Clear speaker always plays on the phone speaker
+- Lower audio latency
+- Battery usage page fixes
+- Wallet tile, wallpaper picker and torch fixes
+- Russian translation completed
+
 26-Nov-2026
 - Vajra-Neo 2.6 kernel
 - Control center styles (Nest, Stock, Plume)
