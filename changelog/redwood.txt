@@ -1,0 +1,87 @@
+18-Dec-2026
+- Synced with the latest Infinity-X source, updated WebView, certificates and other dependencies
+- Vajra-Neo 2.14 kernel
+- Fixed the phone shutting down while charging when warm, it now goes by the real battery temperature
+- Faster app loading while something downloads or installs in the background
+- Fingerprint swipe gestures, on by default (swipe on the sensor to open notifications and more)
+- Fixed fingerprint swipes stopping after the screen turns off
+- Notification shade now fades out smoothly when blur is off
+- Games switch to the game thermal profile on their own
+- Faster side fingerprint unlock
+- Fixed a rare fingerprint freeze
+- Fixed a few system errors at boot
+
+06-Dec-2026
+- Infinity-X 4.3, synced with the latest source
+- December 2026 security patch
+- Vajra-Neo 2.8 kernel
+- Fixed power button sometimes not registering a press
+- Faster screen wake with fingerprint and power button
+- Pixel power HAL for smoother app launches and scrolling
+- Brightness drops a little when the phone is hot
+- Tap to check phone when the screen is off (Pixel style)
+- Lower audio delay in games and music apps
+- Pixel 6 and 6a added back to the PIF fetch list
+- Fixed crashes on some Settings pages
+
+17-Nov-2026
+- Synced with the latest Infinity-X source (17 November), new Updater, Phone and Messages look
+- Vajra-Neo 2.2.1 kernel
+- Charging limit and bypass charging work now
+- Settings search finds everything again after an update
+- With Touch to unlock anytime on, the finger that turns the screen off no longer unlocks it again
+
+13-Nov-2026
+- Synced with the latest Infinity-X source (13 November)
+- Vajra-Neo 2.1 kernel
+- Wi-Fi calling works
+- VoLTE and Wi-Fi calling options show up for every carrier
+- Apps and games no longer close on their own, mostly seen on 6 GB phones
+- Reality Display slider is back
+- Blur starts off on new installs, turn it on from the Blur tile
+- Per-app refresh rate no longer offers 90 Hz, the screen only runs at 60 and 120
+
+07-Nov-2026
+- Infinity-X 4.2, synced with the latest source (7 November)
+- November 2026 security patch
+- Slow motion videos now play in slow motion
+
+06-Nov-2026
+- Vajra-Neo 2.0 kernel
+- Leica camera with Leica looks and watermark
+- Classic video filters work on both cameras
+- Camera torch works after using the quick settings torch
+- Slow motion recording works
+- GameSpace no longer crashes when a game starts
+- Sound keeps working after a soft reboot
+
+30-Oct-2026
+- Synced with the latest Infinity-X source (29 October)
+- Vajra-Neo 1.1 kernel
+- Lines and flicker in some games are gone
+- Hey Google works, the search bar mic on the home screen opens Google voice search too
+- Torch strength slider works
+- Digital USB-C earphones and DACs work
+
+27-Oct-2026
+- Initial release of Vajra-Neo 1.0, a new GKI-based kernel with MGLRU, per-VMA locks, the EEVDF scheduler, sched_ext, zram with lz4 and zstd, Clang CFI and shadow call stack
+- Root with any manager you like
+- Blur is on across the system, updating from an older build? turn on the Blur tile once
+- Recording in other apps no longer loses the mic after WhatsApp used it
+- Front camera video no longer freezes when you tap to focus
+
+21-Oct-2026
+- Synced with the latest Infinity-X source
+- Charging limit now goes from 80 to 100%
+- Default vibration strength is now medium
+
+16-Oct-2026
+- Initial Infinity-X 4.1 build, Android 17
+- Shipped with Vajra 4.1 kernel, KernelSU-Next and SuSFS built in
+- Dolby Atmos: Xiaomi Dolby app on the Motorola DAX engine, spatializer included
+- LHDC v5 Bluetooth audio
+- Rich haptics for every vibration effect
+- Stronger feel for toggles and system effects
+- MIUI Camera, everything works including filters
+- GameSpace from AxionAOSP, high touch sampling for any app with its option
+- Charging bypass support
