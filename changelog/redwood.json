@@ -1,0 +1,32 @@
+{
+  "device": "redwood",
+  "build_date": "20261224-2038",
+  "version": "17.0",
+  "device_changelog": [
+    "Vajra-Neo 3.0 kernel",
+    "December 2026 security patch",
+    "Extras page in Settings with all added features",
+    "Sidebar: choose apps that open it automatically",
+    "More pages can be found in Settings search",
+    "Faster AI wallpaper generation",
+    "Fixed brightness slider in Nest control center",
+    "Improved vibration driver",
+    "Call recording",
+    "Built-in KernelSU root page with module mounting and Zygisk (off by default)",
+    "Option to hide apps from Play Store",
+    "Per-app clipboard access toggle",
+    "Lock sounds page with volume control",
+    "Automatic game detection for thermal profiles",
+    "Dolby now runs on DSP, lower CPU usage",
+    "Fixed robotic voice in Bluetooth calls",
+    "Fixed audio crash with Dolby and spatial audio",
+    "Fixed App lock and multi-user crashes",
+    "Fixed fingerprint freeze with swipe gestures",
+    "Fixed slow charging with screen on when warm",
+    "Smoother notification shade",
+    "Faster update installation",
+    "Fixed Wi-Fi calling preference on Jio",
+    "Added missing Russian translations"
+  ],
+  "system_changelog": []
+}

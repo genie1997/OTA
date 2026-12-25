@@ -1,0 +1,65 @@
+25-Dec-2026
+- Vajra-Neo 3.0 kernel
+- December 2026 security patch
+- Extras page in Settings with all added features
+- Sidebar: choose apps that open it automatically
+- More pages can be found in Settings search
+- Faster AI wallpaper generation
+- Fixed brightness slider in Nest control center
+- Improved vibration driver
+- Call recording
+- Built-in KernelSU root page with module mounting and Zygisk (off by default)
+- Option to hide apps from Play Store
+- Per-app clipboard access toggle
+- Lock sounds page with volume control
+- Automatic game detection for thermal profiles
+- Dolby now runs on DSP, lower CPU usage
+- Fixed robotic voice in Bluetooth calls
+- Fixed audio crash with Dolby and spatial audio
+- Fixed App lock and multi-user crashes
+- Fixed fingerprint freeze with swipe gestures
+- Fixed slow charging with screen on when warm
+- Smoother notification shade
+- Faster update installation
+- Fixed Wi-Fi calling preference on Jio
+- Added missing Russian translations
+
+15-Dec-2026
+- Vajra-Neo 2.11 kernel
+- Backported Android security fixes (Sep-Dec 2026)
+- Face unlock
+- Fingerprint swipe gestures
+- Themed icons for all apps
+- In-call vibration options
+- Battery health page and charging optimization
+- Tap to check phone and Flip to Shhh
+- Pixel Clock, Calculator, Wallpaper & style, Weather and Recorder
+- Pixel wallpapers and sounds
+- Clear speaker always plays on the phone speaker
+- Lower audio latency
+- Battery usage page fixes
+- Wallet tile, wallpaper picker and torch fixes
+- Russian translation completed
+
+26-Nov-2026
+- Vajra-Neo 2.6 kernel
+- Control center styles (Nest, Stock, Plume)
+- Control center layout page
+- Battery bar
+- Volume panel on left side and timeout
+- Liquid drop heads-up
+- Custom switch icon
+- Weather app with weather in control center
+- Mobile data tile toggles without dialog
+
+22-Nov-2026
+- Initial build
+- Android 17, November 2026 security patch
+- Vajra-Neo 2.5 kernel
+- Dolby Atmos
+- Rich haptics
+- Reality Display
+- MIUI Camera 6.4 with Leica
+- High touch polling rate, per-app refresh rate and thermal profiles
+- More Private DNS providers
+- Extra wallpapers

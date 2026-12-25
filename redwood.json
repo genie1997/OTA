@@ -1,0 +1,18 @@
+[
+  {
+    "datetime": 1798144709,
+    "type": "Unofficial",
+    "version": "17.0",
+    "files": [
+      {
+        "filename": "ota-halcyon_redwood-17.0-20261224-2038-Unofficial-GMS.zip",
+        "os_patch_level": "2026-12-01",
+        "os_sdk_level": 37,
+        "ota_property_files": "payload_metadata.bin:4378:175557,payload.bin:4378:2805574729,payload_properties.txt:2805579165:175,apex_info.pb:2092:1414,care_map.pb:3553:778,metadata:69:679,metadata.pb:816:1228",
+        "sha256": "1fd33c16ac0f65b1d1ab4fcac852323fb6e07b81d53d861d58406a96d3599d4b",
+        "size": 2805582394,
+        "url": "https://pixeldrain.com/api/file/LA8vg9R7?download"
+      }
+    ]
+  }
+]
